@@ -1,0 +1,2 @@
+Q2:  Explain how it behaves on different devices.
+ANS: It stays almost the same on different devices like mobile phones, laptops, and desktops because it is based on the root font size. However, it can be changed if the user modifies the browser’s default font size, making it more accessible.

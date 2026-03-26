@@ -1,0 +1,61 @@
+<!--1.Create a box that takes up 80% of the screen width but no more than 600px.-->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .box {
+            width: 80%;
+            max-width: 600px;
+            height: 200px;
+            background-color: lightblue;
+            margin: 10px auto;
+        }
+
+        p {
+            font-size: 1.5rem;
+        }
+
+        #width {
+            height: 250px;
+            background-color: rgb(193, 244, 142);
+        }
+
+        @media(max-width:768px) {
+            #width {
+                background-color: violet;
+            }
+        }
+    </style>
+</head>
+
+<body style="height: 300vh;">
+    <h2>ANSWER NO: 1</h2>
+    <div class="box"></div><br>
+    <hr><br>
+
+    <!--2.Set a paragraph’s font size to 1.5rem and explain how it behaves on different devices.-->
+
+    <h2>ANSWER NO: 2</h2>
+    <p>Our Mission
+        At smallTech we are changing how the world "works". By centring our philosophy around the effort to strive
+        balance between production and consumption.
+
+        Who We Are
+        We are a collective of software developers, designers, and thinkers who believe in the power of technology to
+        create a better world. Our mission is to build tools and platforms that empower individuals and communities,
+        fostering a more equitable and sustainable future.
+
+        Our Expertise
+        Integrate AI across your stack and into your existing workflows. Our service provider network has got all your
+        needs covered</p><br>
+    <hr><br>
+
+    <!--4.Write a media query that changes background color below 768px.-->
+
+    <h2>ANSWER NO:4</h2>
+    <div id="width"></div>
+</body>
+
+</html>
